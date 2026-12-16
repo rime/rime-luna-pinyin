@@ -1,6 +1,6 @@
 # 朙月拼音
 
-配方： ℞ **luna-pinyin**
+配方：℞ **`luna-pinyin`**
 
 [Rime](https://rime.im) 拼音輸入方案
 
@@ -14,6 +14,14 @@
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install luna-pinyin`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
 
-授權條款：見 [LICENSE](LICENSE)
+```sh
+rime install luna-pinyin --frontend auto
+```
+
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
+
+## 授權條款
+
+見 [LICENSE](LICENSE)
